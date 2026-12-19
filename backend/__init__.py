@@ -1,0 +1,1 @@
+"""MeetMind FastAPI backend package."""
